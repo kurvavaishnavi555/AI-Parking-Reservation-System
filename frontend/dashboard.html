@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - SmartPark</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h2>SmartPark</h2>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="booking.html">My Bookings</a>
+            <a href="index.html">Logout</a>
+        </nav>
+    </header>
+
+    <section class="dashboard">
+        <div class="welcome">
+            <h1>Welcome to SmartPark!</h1>
+            <p>Find and reserve your parking space easily.</p>
+        </div>
+
+        <h2 class="section-heading">Your Parking Overview</h2>
+
+        <div class="dashboard-cards">
+
+            <div class="dash-card">
+                <h3>Available Slots</h3>
+                <p class="number">25</p>
+                <span>Slots currently available</span>
+            </div>
+
+            <div class="dash-card">
+                <h3>My Bookings</h3>
+                <p class="number">03</p>
+                <span>Your total reservations</span>
+            </div>
+
+            <div class="dash-card">
+                <h3>AI Prediction</h3>
+                <p class="number">Low</p>
+                <span>Expected parking demand</span>
+            </div>
+
+        </div>
+
+        <div class="search-section">
+            <h2>Find Your Parking Slot</h2>
+            <p>Enter your preferred date and parking time.</p>
+
+            <form id="searchForm">
+
+                <label>Parking Location</label>
+                <input type="text" id="location"
+                       placeholder="Enter parking location" required>
+
+                <label>Parking Date</label>
+                <input type="date" id="parkingDate" required>
+
+                <div class="time-fields">
+                    <div>
+                        <label>Arrival Time</label>
+                        <input type="time" id="arrivalTime" required>
+                    </div>
+
+                    <div>
+                        <label>Departure Time</label>
+                        <input type="time" id="departureTime" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="auth-btn">
+                    Search Parking
+                </button>
+
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 SmartPark | AI-Based Parking Reservation System</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
