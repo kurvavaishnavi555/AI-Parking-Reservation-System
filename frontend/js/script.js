@@ -74,36 +74,3 @@ function confirmBooking() {
           "\nActual booking will be connected to the backend later.");
 }
 
-/* Parking slot selection */
-
-let selectedParkingSlot = "";
-
-function selectSlot(slotId) {
-
-    selectedParkingSlot = slotId;
-
-    document.querySelectorAll(".slot.available").forEach(slot => {
-        slot.classList.remove("selected");
-    });
-
-    const selectedElement = [...document.querySelectorAll(".slot.available")]
-        .find(slot => slot.querySelector("h3").textContent === slotId);
-
-    selectedElement.classList.add("selected");
-
-    document.getElementById("selectedSlot").textContent =
-        "Selected Slot: " + slotId;
-
-    document.getElementById("bookButton").disabled = false;
-}
-
-function confirmBooking() {
-
-    if (selectedParkingSlot === "") {
-        alert("Please select a parking slot.");
-        return;
-    }
-
-    alert("You selected parking slot: " + selectedParkingSlot +
-          "\nActual booking will be connected to the backend later.");
-}

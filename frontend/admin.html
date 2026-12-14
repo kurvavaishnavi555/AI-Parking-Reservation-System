@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - SmartPark</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h2>SmartPark Admin</h2>
+    <nav>
+        <a href="admin.html">Dashboard</a>
+        <a href="index.html">Logout</a>
+    </nav>
+</header>
+
+<section class="admin-page">
+
+    <div class="admin-welcome">
+        <h1>Admin Dashboard</h1>
+        <p>Monitor and manage your parking reservation system.</p>
+    </div>
+
+    <h2 class="admin-heading">System Overview</h2>
+
+    <div class="admin-cards">
+
+        <div class="admin-card">
+            <h3>Total Users</h3>
+            <p>120</p>
+        </div>
+
+        <div class="admin-card">
+            <h3>Total Slots</h3>
+            <p>50</p>
+        </div>
+
+        <div class="admin-card">
+            <h3>Available Slots</h3>
+            <p>32</p>
+        </div>
+
+        <div class="admin-card">
+            <h3>Total Bookings</h3>
+            <p>85</p>
+        </div>
+
+    </div>
+
+    <div class="admin-section">
+        <h2>Parking Slot Management</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Slot ID</th>
+                    <th>Location</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="adminSlotTable">
+                <tr>
+                    <td>A01</td>
+                    <td>Hyderabad</td>
+                    <td>Available</td>
+                    <td><button onclick="toggleSlot(this)">Change Status</button></td>
+                </tr>
+
+                <tr>
+                    <td>A02</td>
+                    <td>Hyderabad</td>
+                    <td>Occupied</td>
+                    <td><button onclick="toggleSlot(this)">Change Status</button></td>
+                </tr>
+
+                <tr>
+                    <td>A03</td>
+                    <td>Hyderabad</td>
+                    <td>Available</td>
+                    <td><button onclick="toggleSlot(this)">Change Status</button></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="admin-section">
+        <h2>Recent Reservations</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>User</th>
+                    <th>Slot</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Sample User</td>
+                    <td>A01</td>
+                    <td>2026-12-14</td>
+                    <td>Confirmed</td>
+                </tr>
+
+                <tr>
+                    <td>Sample User 2</td>
+                    <td>A03</td>
+                    <td>2026-12-15</td>
+                    <td>Confirmed</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 SmartPark | Admin Panel</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
