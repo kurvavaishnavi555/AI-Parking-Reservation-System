@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parking Slots - SmartPark</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h2>SmartPark</h2>
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="booking.html">Parking Slots</a>
+        <a href="index.html">Logout</a>
+    </nav>
+</header>
+
+<section class="slots-page">
+
+    <div class="slots-heading">
+        <h1>Available Parking Slots</h1>
+        <p>Choose a suitable parking slot for your journey.</p>
+    </div>
+
+    <div class="search-summary">
+        <h3>Parking Search Details</h3>
+        <p>Location: Hyderabad</p>
+        <p>Date: Sample Date</p>
+        <p>Time: 10:00 AM – 12:00 PM</p>
+    </div>
+
+    <div class="prediction-box">
+        <h3>AI Parking Prediction</h3>
+        <p>Expected parking demand: Low</p>
+        <p>These are sample predictions for demonstration.</p>
+    </div>
+
+    <h2 class="slot-title">Select Your Slot</h2>
+
+    <div class="slot-grid">
+
+        <div class="slot available" onclick="selectSlot('A01')">
+            <h3>A01</h3>
+            <p>Available</p>
+        </div>
+
+        <div class="slot occupied">
+            <h3>A02</h3>
+            <p>Occupied</p>
+        </div>
+
+        <div class="slot available" onclick="selectSlot('A03')">
+            <h3>A03</h3>
+            <p>Available</p>
+        </div>
+
+        <div class="slot available" onclick="selectSlot('A04')">
+            <h3>A04</h3>
+            <p>Available</p>
+        </div>
+
+        <div class="slot occupied">
+            <h3>A05</h3>
+            <p>Occupied</p>
+        </div>
+
+        <div class="slot available" onclick="selectSlot('A06')">
+            <h3>A06</h3>
+            <p>Available</p>
+        </div>
+
+    </div>
+
+    <div class="booking-action">
+        <h3 id="selectedSlot">No slot selected</h3>
+        <button id="bookButton" class="auth-btn" onclick="confirmBooking()" disabled>
+            Confirm Booking
+        </button>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 SmartPark | AI-Based Parking Reservation System</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
