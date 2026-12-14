@@ -119,3 +119,84 @@ footer {
     text-align: center;
     padding: 20px;
 }
+
+
+/* Login and Registration */
+
+.auth-container {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 15px;
+    background: #F5F4EE;
+}
+
+.auth-box {
+    background: white;
+    width: 100%;
+    max-width: 430px;
+    padding: 35px;
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(52, 75, 67, 0.10);
+}
+
+.auth-box h1 {
+    text-align: center;
+    color: #426B60;
+    margin-bottom: 10px;
+}
+
+.auth-box > p {
+    text-align: center;
+    color: #687A70;
+    margin-bottom: 25px;
+}
+
+.auth-box label {
+    display: block;
+    margin: 15px 0 7px;
+    color: #426B60;
+    font-weight: 600;
+}
+
+.auth-box input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #DCE8DF;
+    border-radius: 6px;
+    outline: none;
+    font-size: 15px;
+}
+
+.auth-box input:focus {
+    border-color: #78988A;
+}
+
+.auth-btn {
+    width: 100%;
+    padding: 13px;
+    margin-top: 25px;
+    background: #78988A;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.auth-btn:hover {
+    background: #426B60;
+}
+
+.auth-box .auth-link {
+    margin-top: 22px;
+    margin-bottom: 0;
+    font-size: 14px;
+}
+
+.auth-link a {
+    color: #426B60;
+    font-weight: bold;
+    text-decoration: none;
+}

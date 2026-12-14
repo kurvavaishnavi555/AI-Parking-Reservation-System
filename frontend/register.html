@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - SmartPark</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h2>SmartPark</h2>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <section class="auth-container">
+        <div class="auth-box">
+            <h1>Create Account</h1>
+            <p>Join SmartPark and reserve your parking slot</p>
+
+            <form id="registerForm">
+                <label>Full Name</label>
+                <input type="text" id="regName"
+                       placeholder="Enter your name" required>
+
+                <label>Email Address</label>
+                <input type="email" id="regEmail"
+                       placeholder="Enter your email" required>
+
+                <label>Phone Number</label>
+                <input type="tel" id="regPhone"
+                       placeholder="Enter your phone number" required>
+
+                <label>Password</label>
+                <input type="password" id="regPassword"
+                       placeholder="Create a password" required>
+
+                <button type="submit" class="auth-btn">
+                    Register
+                </button>
+            </form>
+
+            <p class="auth-link">
+                Already have an account?
+                <a href="login.html">Login here</a>
+            </p>
+        </div>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
